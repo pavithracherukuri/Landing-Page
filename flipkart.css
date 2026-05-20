@@ -1,0 +1,185 @@
+.outer{
+           border:2px solid black;
+           height:max-content;
+           margin:20px;
+        }
+       .sticky-main
+       {
+        /* border: 2px solid red; */
+        position: sticky;
+            top:0px;
+            background-color: white;
+            margin-bottom:15px;
+            z-index:1000;
+       }
+        .nav-main
+        { 
+            margin-top:10px;
+            height:110px;
+            display:flex;
+            flex-direction: column;
+            justify-content: space-between;
+            
+        }
+.navbar
+{
+    
+    display:flex;
+    justify-content:space-between;
+    margin-left:10px;
+    /* border:2px solid red; */
+}
+
+.navbar-left
+{
+    width:50%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border:2px solid red; */
+}
+
+.navbar-right
+{
+    width:30%;
+    
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    
+    /* border:2px solid red; */
+}
+/* .location
+{
+    margin:0;
+    display:flex;
+} */
+
+button{
+   display:flex;
+   justify-content:center;
+   align-items:center;
+}
+.nav-button button
+{
+
+    padding:5px;
+    padding-left:20px;
+    padding-right:30px;
+    border:none;
+    border-radius:8px;
+    
+}
+.nav-butonr button{
+    border:none;
+    padding:7px;
+}
+
+.nav-button img{
+    height:20px;
+    width:25px;
+    padding:5px;
+}
+
+#b1 button{
+    background-color: yellow;
+}
+
+
+.search
+{
+    margin-left:25px;
+    display:flex;
+    /* border:2px solid black; */
+    justify-content: space-between;
+}
+
+.search-bar
+{
+    width:80%;
+    /* border:2px solid yellowgreen; */
+    
+}
+.search-bar input{
+    width:850px;
+    padding:10px;
+    padding-left:10px;
+    /* padding-right:72%; */
+    border:2px solid skyblue;
+    border-radius: 10px;;
+}
+.search-right
+{
+    width:20%;
+    display:flex;
+    justify-content: space-between;
+    margin-right:15px;
+    /* border:2px solid red; */
+}
+
+.account1
+{
+    display:none;
+    width:200px;
+}
+.account{
+    position: relative;
+}
+.account:hover .account1{
+     position:absolute;
+    top:40px;
+     right:20px;
+    background:white;
+    padding:10px; 
+    display:block;
+    
+}
+.more1
+{
+    display:none;
+    width:200px;
+}
+.more{
+    position: relative;
+}
+.more:hover .more1{
+     position:absolute;
+    top:40px;
+     right:20px;
+    background:white;
+    padding:10px; 
+    display:block;
+}
+.account i{
+    font-size: 20px;
+}
+.account{
+   display:flex;
+   align-items:center;
+   gap:5px;
+}
+.cart{
+   display:flex;
+   align-items:center;
+   gap:5px;
+}
+.nav-hr{
+    width:98%;
+}
+
+.nav-items
+{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:10px;
+   
+}
+.nav-items i{
+    font-size:20px;
+    
+}
+.items{
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+}

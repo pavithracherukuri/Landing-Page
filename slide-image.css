@@ -1,0 +1,18 @@
+
+
+.image-5
+{
+    
+    display:flex;
+    justify-content:space-around;
+    overflow: scroll;
+    /* overflow:auto; */
+    scrollbar-width: none;
+}
+.imgslide img
+{
+    margin-left:20px;
+    height:250px;
+    width:450px;
+    border-radius: 20px;
+}
